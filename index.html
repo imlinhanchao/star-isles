@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#051333" />
+    <title>星屿 · Star Isles</title>
+    <link rel="icon" href="assets/fox.webp" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 60 60">
+        <g stroke="#ffde95" fill="none" stroke-width="1.5">
+          <path d="M9 33A22 22 0 0 1 39 9M51 25A22 22 0 0 1 17 48" />
+          <path d="M39 17C70 2 63 20 38 36S-10 58 9 37" stroke-width="2" />
+        </g>
+        <path
+          d="M29 6C31 22 32 23 46 27C32 30 31 31 29 46C26 31 25 30 11 27C25 24 26 22 29 6M10 7L12 12L17 14L12 15L10 21L8 15L3 14L8 12M48 39L50 44L55 46L50 47L48 53L46 47L41 46L46 44"
+          fill="currentColor"
+        />
+        <path d="M29 19L32 27L29 34L26 27Z" fill="#fffbed" />
+      </symbol>
+      <symbol id="levels" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1.6" />
+        <rect x="14" y="3" width="7" height="7" rx="1.6" />
+        <rect x="3" y="14" width="7" height="7" rx="1.6" />
+        <rect x="14" y="14" width="7" height="7" rx="1.6" />
+      </symbol>
+      <symbol id="volume" viewBox="0 0 24 24">
+        <path d="M3 9H6L12 4V20L6 15H3Q2 15 2 14V10Q2 9 3 9ZM16 8Q19.5 12 16 16M19 5Q25 12 19 19" />
+      </symbol>
+      <symbol id="mute" viewBox="0 0 24 24">
+        <path d="M3 9H6L12 4V20L6 15H3Q2 15 2 14V10Q2 9 3 9ZM16 9L22 15M22 9L16 15" />
+      </symbol>
+      <symbol id="question" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M9 9a3.1 3.1 0 1 1 4.6 2.7Q12 12.6 12 14.3M12 17.4v.15" stroke-width="2.1" />
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M9 4H4V9M15 4H20V9M9 20H4V15M15 20H20V15" />
+      </symbol>
+      <symbol id="shrink" viewBox="0 0 24 24">
+        <path d="M4 9H9V4M20 9H15V4M4 15H9V20M20 15H15V20" />
+      </symbol>
+      <symbol id="undo" viewBox="0 0 24 24">
+        <path d="M9 5L3 10L9 15M4 10H15C23 10 23 20 15 20H12" />
+      </symbol>
+      <symbol id="restart" viewBox="0 0 24 24"><path d="M3 4V10H9M3.5 9A9 9 0 1 1 4 16" /></symbol>
+      <symbol id="bulb" viewBox="0 0 24 24">
+        <path
+          d="M9 16.4C9 14.4 5.5 13 5.5 8.8A6.5 6.5 0 1 1 18.5 8.8C18.5 13 15 14.4 15 16.4ZM9.5 19.4H14.5M11 22H13"
+        />
+      </symbol>
+      <symbol id="star" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="currentColor"
+          d="M12 2L15 8.5L22 9.6L16.9 14.5L18.1 21.5L12 18.1L5.9 21.5L7.1 14.5L2 9.6L9 8.5Z"
+        />
+      </symbol>
+      <symbol id="paw" viewBox="0 0 24 24">
+        <g stroke="none" fill="currentColor" transform="rotate(-10,12,12)">
+          <ellipse cx="4" cy="10" rx="2.3" ry="3.4" transform="rotate(-24 4 10)" />
+          <ellipse cx="9" cy="5.6" rx="2.5" ry="3.5" />
+          <ellipse cx="15.5" cy="5.6" rx="2.5" ry="3.5" />
+          <ellipse cx="20.5" cy="11" rx="2.3" ry="3.4" transform="rotate(25 20.5 11)" />
+          <path
+            d="M12 11C15.8 11 16.2 13.5 18.7 16.6C21 20.3 17.3 22.3 14.1 21C11 20 10.6 21.2 7.3 21.2C4 21.2 3.5 18.8 4.7 16.6C7 13.4 8.6 11 12 11Z"
+          />
+        </g>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5" /></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M9 5L16 12L9 19" /></symbol>
+      <symbol id="lock" viewBox="0 0 24 24">
+        <rect x="4" y="10" width="16" height="12" rx="3" />
+        <path d="M7 10V7A5 5 0 0 1 17 7V10M12 15V17" />
+      </symbol>
+      <symbol id="click" viewBox="0 0 24 24">
+        <path
+          d="M9 13V5a2 2 0 0 1 4 0v5c.9-1.4 3-1.2 3.5.6 1.4-1 2.7-.4 3 1.2 1.4-.9 2.5.5 2.5 2v1.1c0 2.5-1 5-2.5 7h-10l-6-7.5c-1.6-2.2.9-4.1 2.5-2.7L9 14M4.6 4l-1.8-1.5M4 8H1M17 4L19 2"
+        />
+      </symbol>
+    </svg>
+    <div id="sky"></div>
+    <canvas id="skyFX" aria-hidden="true"></canvas>
+    <header>
+      <div class="brand" aria-label="星屿 Star Isles">
+        <svg><use href="#mark" /></svg>
+        <div><b>星屿</b><small>STAR ISLES</small></div>
+      </div>
+      <nav>
+        <button id="select" class="glass" aria-label="选择关卡">
+          <svg><use href="#levels" /></svg><span>关卡</span>
+        </button>
+        <button id="audio" class="glass" title="关闭声音" aria-label="关闭声音">
+          <svg><use href="#volume" /></svg>
+        </button>
+        <button id="help" class="glass" title="玩法说明" aria-label="玩法说明">
+          <svg><use href="#question" /></svg>
+        </button>
+        <button id="fullscreen" class="glass" title="全屏" aria-label="全屏">
+          <svg><use href="#expand" /></svg>
+        </button>
+      </nav>
+    </header>
+    <main id="game">
+      <div id="info">
+        <div class="ornament" id="stage"></div>
+        <h1 id="levelName"></h1>
+        <div class="stats">
+          <span class="score"
+            ><svg class="gold"><use href="#star" /></svg><strong id="count">0</strong
+            ><span class="slash">/</span><span id="total">3</span></span
+          >
+          <i></i>
+          <span class="steps"
+            ><svg><use href="#paw" /></svg><strong id="step">0</strong> 步</span
+          >
+          <span id="phase" hidden></span>
+        </div>
+      </div>
+      <div id="field">
+        <canvas
+          id="world"
+          aria-label="浮空石板棋盘，点击相邻石板或用方向键移动小狐狸"
+          role="application"
+        ></canvas>
+        <div id="message" role="status" aria-live="polite" hidden></div>
+      </div>
+      <footer>
+        <p id="instruction">
+          <svg><use href="#click" /></svg><span></span>
+        </p>
+        <div id="actions">
+          <button id="back" class="glass">
+            <svg><use href="#undo" /></svg>撤销<kbd>Z</kbd>
+          </button>
+          <button id="reset" class="glass">
+            <svg><use href="#restart" /></svg>重来<kbd>R</kbd>
+          </button>
+          <button id="hint" class="glass">
+            <svg><use href="#bulb" /></svg>提示<kbd>H</kbd>
+          </button>
+        </div>
+      </footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+    <script src="dist/game.js"></script>
+  </body>
+</html>

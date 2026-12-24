@@ -1,0 +1,32 @@
+{
+  "name": "star-isles",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/build.js --serve",
+    "build": "node scripts/build.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.js",
+    "verify": "npm run lint && npm test && npm run build && npm run report && npm run test:browser",
+    "format": "prettier --write src scripts tests style.css index.html package.json",
+    "lint": "prettier --check src scripts tests style.css index.html package.json",
+    "candidate": "node scripts/design-maps.js",
+    "report": "node scripts/report.js"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "printWidth": 105
+  },
+  "devDependencies": {
+    "@fontsource/noto-sans-sc": "^5.3.2",
+    "@fontsource/noto-serif-sc": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "subset-font": "^2.10.0"
+  }
+}
